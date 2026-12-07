@@ -1,0 +1,22 @@
+# ---- 本地账号数据与凭证：绝不入库 ----
+config/accounts.json
+config/*.local.json
+config/ui_prefs.json*
+data/accounts/
+data/samples/
+data/*.log
+certs/*.key
+
+# ---- 运行产物 ----
+__pycache__/
+*.py[cod]
+*.pyo
+.workbuddy/
+*.sqlite3
+*.sqlite3-wal
+*.sqlite3-shm
+
+# ---- 抓包/日志原件 ----
+*.req.txt
+*.resp.txt
+journal/
